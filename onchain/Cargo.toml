@@ -1,0 +1,24 @@
+[package]
+name = "marks-phoenix"
+description = "Marks desk. Phoenix perpetuals is the order book, margin engine, and market list."
+edition = "2021"
+license = "MIT"
+publish = false
+version = "0.1.0"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+
+[dependencies]
+borsh = { version = "1.7", features = ["derive"] }
+phoenix-rise = { version = "0.14", default-features = false, features = ["cpi"] }
+pinocchio = "0.9.3"
+pinocchio-pubkey = "0.3"
+sha2 = "0.10"
+solana-pubkey = { version = "4.2", default-features = false }
+
+[profile.release]
+overflow-checks = true
+lto = "fat"
+codegen-units = 1
+opt-level = "z"
