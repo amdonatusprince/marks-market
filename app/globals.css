@@ -1,0 +1,23 @@
+@import "@fontsource-variable/inter";
+@import "@fontsource-variable/fraunces/full.css";
+@import "@fontsource-variable/fraunces/full-italic.css";
+@import "@fontsource-variable/manrope";
+@import "@fontsource-variable/jetbrains-mono";
+
+@import "tailwindcss";
+@import "./marks/marks.css";
+@import "./wallet-adapter.css";
+@import "./wallet-modal.css";
+
+@source "./**/*.{ts,tsx}";
+
+@media (prefers-reduced-motion: reduce) {
+  .btn-gold,
+  .btn-line {
+    transition: none;
+  }
+
+  .btn-gold:hover:not(:disabled) {
+    transform: none;
+  }
+}
