@@ -1,8 +1,12 @@
 # Marks
 
-Marks is a trading desk for perpetual futures and tokenized stocks. Trade the live mark on margin, or open a fully collateralized defined-risk option with no liquidation. Buy or sell a stock at its posted price. Borrow USDC against an open perp or a stock holding, or send USDC, the perp, or the stock as a gift link.
+Options market for perpetual futures and tokenized stocks with a known maximum loss and no liquidation. 
 
-The program on devnet is `3cwFSaMtqNWy3SvjePvQT3JR4XAkALn2HhZswvC6Guwh`. Phoenix publishes the perp mark. CoinGecko publishes the stock price. The desk authority posts either price into the program. Marks keeps the balances, the positions, the stock units, the loans, and the gifts.
+Borrow USDC against an open perp or a stock position, or send as a claimable gift link.
+
+The program on devnet is `3cwFSaMtqNWy3SvjePvQT3JR4XAkALn2HhZswvC6Guwh`. 
+
+Phoenix publishes the perp mark. CoinGecko publishes the stock price. The desk authority posts either price into the program. Marks keeps the balances, the positions, the stock units, the loans, and the gifts.
 
 ```mermaid
 flowchart LR
